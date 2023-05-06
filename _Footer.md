@@ -1,0 +1,1 @@
+All rights at [BDM](https://bdmeter.info) . 2018-2023
